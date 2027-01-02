@@ -34,3 +34,4 @@ button[aria-disabled=true] { background: var(--gris); cursor: progress }
 #estado { font-weight: 700; margin: 1rem 0 0 } #estado:empty { display: none } .mal { color: var(--rojo) }
 footer { border-top: 1px solid var(--linea); padding: 1.25rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem }
 footer a { display: inline-flex; align-items: center; min-height: 44px }
+#google { min-height: 44px; margin-bottom: 1.25rem } #quien { font-weight: 700 } [hidden] { display: none !important }
